@@ -1,0 +1,15 @@
+name: eka-developer-mcp
+description: MCP server for Eka Care developer documentation. Helps AI agents understand and integrate Eka's healthcare APIs covering EMR, Health AI, ABDM, and more.
+homepage: https://developer.eka.care
+license: MIT
+
+startCommand:
+  type: http
+  url: https://mcp.eka.care/developer
+
+tags:
+  - healthcare
+  - eka-care
+  - documentation
+  - api-reference
+  - india

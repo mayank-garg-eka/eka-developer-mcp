@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "eka-developer-mcp"
+version = "0.1.0"
+description = "MCP server for Eka Care developer documentation — helps AI agents understand and integrate Eka's APIs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["mcp", "eka-care", "healthcare", "api", "documentation"]
+dependencies = [
+    "fastmcp>=2.0.0",
+    "httpx>=0.24.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+eka-developer-mcp = "eka_developer_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["eka_developer_mcp"]
